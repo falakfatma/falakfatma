@@ -27,8 +27,3 @@ I build small, thoughtful tools that make everyday things easier, from a calmer 
 | [**Reddit Scraper**](https://apify.com/aster_data/reddit-mcp-actor) | Structures archived posts, comment threads, and user history |
 | [**Website Screenshot & Mockup Studio**](https://apify.com/aster_data/website-screenshot-studio) | Turns URLs into screenshots, PDFs, and device mockups |
 
-### 💬 Let's make something
-
-Have a good problem, an idea, or just a friendly hello? [Send me an email](mailto:falakfatma510@gmail.com).
-
-<sub>This repo also holds the source of my portfolio site. See the [development notes](docs/DEVELOPMENT.md).</sub>
