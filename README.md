@@ -2,7 +2,7 @@
 
 ## Hi, I'm Falak 👋
 
-I build small, thoughtful tools that make everyday things easier, from a calmer browser to web data that just makes sense. So far that's **11 published projects**: 5 Chrome extensions and 6 Apify Actors.
+I build small, thoughtful tools that make everyday things easier, from a calmer browser to web data that just makes sense. So far that's **11 published projects**: 5 Chrome extensions and 5 Apify Actors.
 
 [LinkedIn](https://www.linkedin.com/in/falak-fatma-22b7972a1/) · [Apify](https://apify.com/aster_data)
 
