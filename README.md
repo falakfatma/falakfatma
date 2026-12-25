@@ -24,6 +24,5 @@ I build small, thoughtful tools that make everyday things easier, from a calmer 
 | [**Threads Keyword Monitor & Search Scraper**](https://apify.com/aster_data/threads-search-scraper-pro) | Searches public Threads posts by keyword or hashtag, with no login |
 | [**Facebook Reels Scraper**](https://apify.com/aster_data/facebook-reels-scraper) | Collects play counts, reactions, comments, and captions from public Reels |
 | [**X Profile Scraper & Monitor**](https://apify.com/aster_data/x-profile-scraper) | Pulls public X profiles in bulk and tracks what changes between runs |
-| [**Reddit Scraper**](https://apify.com/aster_data/reddit-mcp-actor) | Structures archived posts, comment threads, and user history |
 | [**Website Screenshot & Mockup Studio**](https://apify.com/aster_data/website-screenshot-studio) | Turns URLs into screenshots, PDFs, and device mockups |
 
