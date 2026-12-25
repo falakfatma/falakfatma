@@ -8,11 +8,5 @@ Edit content in `dist/index.html`, styling in `dist/styles.css`, and interaction
 
 Project names and descriptions were checked against the published Chrome Web Store listings and [Falak's Apify profile](https://apify.com/aster_data). The profile also supplied the public GitHub and LinkedIn links. Email comes from the Chrome Web Store developer listings.
 
-Original supplied Apify links:
 
-- https://console.apify.com/actors/ZNb1DvfvhnucO3l7n/input
-- https://console.apify.com/actors/LvdmpQiS9qTxu1bfx/
 
-Design references: [Marc Lou](https://marclou.com/), [Anas Nadeem](https://www.whoareyouanas.com/), and [Rob Hallam](https://robhallam.com/). Their personal details, metrics, and copy are not used.
-
-The Sites deployment identity is stored in `.openai/hosting.json`. Keep the project ID when updating this Site.
