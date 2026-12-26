@@ -1,8 +1,8 @@
-<img src=".github/assets/banner.svg" alt="Falak Fatma, developer and maker. A little code. A little curiosity. A lot less friction." width="100%">
+<img src=".github/assets/banner.svg" alt="Falak Fatma, developer and maker. Built for the browser. Engineered for web data." width="100%">
 
 ## Hi, I'm Falak 👋
 
-I build small, thoughtful tools that make everyday things easier, from a calmer browser to web data that just makes sense. So far that's **11 published projects**: 5 Chrome extensions and 6 Apify Actors.
+What can a browser do for you, and what can the open web tell you? I build Chrome extensions and Apify Actors to find out, specializing in browser engineering and web data automation. I've published **11 products** to the Chrome Web Store and Apify, including tools that export Facebook group data locally, monitor Threads by keyword and turn URLs into screenshots and device mockups. Each one is live, so pick a problem below and try the tool that solves it.
 
 [Email](mailto:falakfatma510@gmail.com) · [LinkedIn](https://www.linkedin.com/in/falak-fatma-22b7972a1/) · [Apify](https://apify.com/aster_data)
 
