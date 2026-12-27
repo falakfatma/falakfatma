@@ -12,7 +12,7 @@ const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
 if (duplicates.length) issues.push(`Duplicate IDs: ${duplicates.join(', ')}`);
 for (const [, target] of html.matchAll(/(?:href|src)="#([^"]+)"/g)) if (!ids.includes(target)) issues.push(`Missing anchor: ${target}`);
-for (const [, local] of html.matchAll(/(?:href|src)="([^"#:]+\.(?:css|js|svg))"/g)) {
+for (const [, local] of html.matchAll(/(?:href|src)="([^"#:]+\.(?:css|js|svg|png))"/g)) {
   if (!local.startsWith('http')) await access(resolve(root, local)).catch(() => issues.push(`Missing asset: ${local}`));
 }
 for (const [, attrs] of html.matchAll(/<a\b([^>]*\btarget="_blank"[^>]*)>/g)) if (!attrs.includes('noopener')) issues.push('External link missing noopener');

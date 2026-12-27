@@ -1,45 +1,28 @@
-const filters = [...document.querySelectorAll('[data-filter]')];
-const extensionProjects = document.querySelector('#extension-projects');
-const automationProjects = document.querySelector('#automation-projects');
-const filterStatus = document.querySelector('#filter-status');
+// Toolbar pins open the matching extension popup in the hero.
+const pins = [...document.querySelectorAll('[data-popup]')];
+const popup = document.querySelector('#popup');
 
-filters.forEach(button => {
-  button.addEventListener('click', () => {
-    const selected = button.dataset.filter;
-    filters.forEach(filter => {
-      const active = filter === button;
-      filter.classList.toggle('active', active);
-      filter.setAttribute('aria-pressed', String(active));
+function placeNotch() {
+  const active = pins.find(pin => pin.getAttribute('aria-pressed') === 'true').getBoundingClientRect();
+  const right = popup.getBoundingClientRect().right - (active.left + active.width / 2);
+  popup.style.setProperty('--notch', `${Math.max(24, right)}px`);
+}
+
+pins.forEach(pin => {
+  pin.addEventListener('click', () => {
+    pins.forEach(other => {
+      const active = other === pin;
+      other.setAttribute('aria-pressed', String(active));
+      document.querySelector(`#pop-${other.dataset.popup}`).hidden = !active;
     });
-    extensionProjects.hidden = selected === 'automation';
-    automationProjects.hidden = selected === 'extension';
-    filterStatus.textContent = selected === 'all' ? 'Showing all 11 projects.' : selected === 'extension' ? 'Showing 5 Chrome extensions.' : 'Showing 6 automation tools.';
+    placeNotch();
+    // The toolbar is sticky, so bring the popup back into view from further down the page.
+    if (popup.getBoundingClientRect().top < 0) window.scrollTo({ top: 0 });
   });
 });
 
-const taskCheckboxes = [...document.querySelectorAll('.demo-tasks input')];
-const noteCount = document.querySelector('.note-count');
-const completionToast = document.querySelector('.completion-toast');
-let toastTimeout;
-taskCheckboxes.forEach(checkbox => {
-  checkbox.addEventListener('change', () => {
-    const completed = taskCheckboxes.filter(task => task.checked).length;
-    noteCount.textContent = `${completed} / ${taskCheckboxes.length}`;
-    if (completed === taskCheckboxes.length) {
-      completionToast.classList.add('visible');
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => completionToast.classList.remove('visible'), 3500);
-    }
-  });
-});
-
-const focusToggle = document.querySelector('#focus-toggle');
-focusToggle.addEventListener('click', () => {
-  const enabled = focusToggle.getAttribute('aria-checked') !== 'true';
-  focusToggle.setAttribute('aria-checked', String(enabled));
-  document.querySelector('#focus-caption').textContent = enabled ? 'A little less scrolling.' : 'A little break is okay, too.';
-  document.querySelector('.hero-playground').classList.toggle('focus-off', !enabled);
-});
+window.addEventListener('resize', placeNotch);
+placeNotch();
 
 const email = 'falakfatma510@gmail.com';
 const copyButton = document.querySelector('#copy-email');
@@ -47,23 +30,20 @@ const copyStatus = document.querySelector('#copy-status');
 let copyTimeout;
 copyButton.addEventListener('click', async () => {
   try {
-    if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
     await navigator.clipboard.writeText(email);
-    copyButton.querySelector('span').textContent = 'Copied!';
-    copyStatus.textContent = 'Email copied. Looking forward to your hello.';
+    copyButton.textContent = 'Copied';
+    copyStatus.textContent = 'Email address copied.';
   } catch {
-    copyStatus.textContent = email;
-    const range = document.createRange();
-    range.selectNodeContents(copyStatus);
-    const selection = window.getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
+    // Clipboard blocked: select the visible address so it can be copied by hand.
+    window.getSelection().selectAllChildren(document.querySelector('.email'));
+    copyButton.textContent = 'Press copy';
+    copyStatus.textContent = 'Email address selected.';
   }
   clearTimeout(copyTimeout);
   copyTimeout = setTimeout(() => {
-    copyButton.querySelector('span').textContent = 'Copy email';
+    copyButton.textContent = 'Copy email';
     copyStatus.textContent = '';
-  }, 5000);
+  }, 4000);
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
