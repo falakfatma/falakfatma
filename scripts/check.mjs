@@ -12,10 +12,24 @@ const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
 if (duplicates.length) issues.push(`Duplicate IDs: ${duplicates.join(', ')}`);
 for (const [, target] of html.matchAll(/(?:href|src)="#([^"]+)"/g)) if (!ids.includes(target)) issues.push(`Missing anchor: ${target}`);
-for (const [, local] of html.matchAll(/(?:href|src)="([^"#:]+\.(?:css|js|svg|png))"/g)) {
+for (const [, local] of html.matchAll(/(?:href|src)="([^"#:]+\.(?:css|js|svg|png|html))"/g)) {
   if (!local.startsWith('http')) await access(resolve(root, local)).catch(() => issues.push(`Missing asset: ${local}`));
 }
 for (const [, attrs] of html.matchAll(/<a\b([^>]*\btarget="_blank"[^>]*)>/g)) if (!attrs.includes('noopener')) issues.push('External link missing noopener');
+const guidePages = [
+  'facebook-post-scraper/export-facebook-group-posts-to-csv.html',
+  'facebook-post-scraper/local-chrome-extension-vs-cloud-facebook-scrapers.html',
+  'facebook-post-scraper/scrape-facebook-posts-any-language-utf8-excel.html',
+];
+for (const guide of guidePages) {
+  const guideHtml = await readFile(resolve(root, guide), 'utf8').catch(() => {
+    issues.push(`Missing guide page: ${guide}`);
+    return '';
+  });
+  for (const [, attrs] of guideHtml.matchAll(/<a\b([^>]*\btarget="_blank"[^>]*)>/g)) {
+    if (!attrs.includes('noopener')) issues.push(`External link missing noopener in ${guide}`);
+  }
+}
 const extensionIds = [...new Set([...html.matchAll(/chromewebstore\.google\.com\/detail\/[^/]+\/([a-z]{32})/g)].map(match => match[1]))];
 if (extensionIds.length !== 5) issues.push(`Expected five distinct published extensions, got ${extensionIds.length}`);
 const actors = [...html.matchAll(/apify\.com\/aster_data\/([a-z0-9-]+)/g)].map(match => match[1]);

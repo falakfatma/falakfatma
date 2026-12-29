@@ -161,3 +161,55 @@ h1 { font-size: clamp(42px, 5.7vw, 80px); font-weight: 850; line-height: .98; le
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Facebook extension guides block on homepage */
+.fb-guides { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.fb-guides-label { font-size: 13px; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; color: var(--soft); margin-bottom: 10px; }
+.fb-guides-list { display: grid; gap: 8px; border-top: 0 !important; margin-bottom: 0 !important; }
+.fb-guides-list li { padding: 0 !important; border-bottom: 0 !important; }
+.fb-guides-list a { display: inline-flex; align-items: baseline; gap: 6px; font-size: 15px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.fb-guides-list a:hover { color: #1b66e5; text-decoration-thickness: 2.5px; }
+.pop figcaption .pop-links { display: flex; align-items: center; gap: 14px; }
+
+/* Standalone SEO/AEO guide pages (matching portfolio design system) */
+.guide-hero { background: var(--yellow); padding: clamp(40px, 6vw, 72px) 0; }
+.guide-wrap { max-width: 820px; margin: 0 auto; padding: 0 var(--gutter); }
+.crumb { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+.crumb a { text-decoration: underline; text-underline-offset: 4px; }
+.guide-hero h1 { font-size: clamp(32px, 4.6vw, 56px); font-weight: 850; line-height: 1.04; letter-spacing: -.035em; }
+.guide-lead { margin-top: 18px; font-size: 19px; line-height: 1.5; max-width: 44em; }
+.guide-body { padding: clamp(44px, 6vw, 72px) 0 clamp(64px, 8vw, 100px); }
+.guide-body h2 { font-size: clamp(24px, 3vw, 34px); margin: 40px 0 14px; }
+.guide-body h2:first-child { margin-top: 0; }
+.guide-body p { margin-bottom: 16px; color: var(--soft); }
+.guide-body p strong, .guide-body li strong { color: var(--ink); }
+.guide-body ul.bullets, .guide-body ol.steps-list { margin: 0 0 20px; padding-left: 22px; color: var(--soft); }
+.guide-body ul.bullets { list-style: disc; }
+.guide-body ul.bullets li, .guide-body ol.steps-list li { margin-bottom: 10px; }
+.tldr-box { background: #eff1f4; border-left: 4px solid #1b66e5; padding: 18px 20px; border-radius: 0 8px 8px 0; margin: 0 0 28px; color: var(--ink); }
+.tldr-box p { margin: 0; color: var(--ink); }
+.guide-table-wrap { overflow-x: auto; margin: 18px 0 28px; border: 1px solid var(--rule); border-radius: 8px; }
+.guide-table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 15px; }
+.guide-table th, .guide-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--rule); }
+.guide-table th { background: #eff1f4; font-weight: 750; color: var(--ink); }
+.guide-table tr:last-child td { border-bottom: 0; }
+.guide-table td { color: var(--soft); }
+.guide-table td strong { color: var(--ink); }
+.guide-video { margin: 24px 0 28px; display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; background: #eff1f4; border-radius: 10px; padding: 18px; }
+.guide-video-frame { aspect-ratio: 9 / 16; width: 100%; border-radius: 8px; overflow: hidden; background: #000; }
+.guide-video-frame iframe { width: 100%; height: 100%; border: 0; }
+.guide-cta { background: var(--yellow); border-radius: 10px; padding: 26px 28px; margin: 36px 0 28px; }
+.guide-cta h3 { font-size: 24px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 8px; }
+.guide-cta p { color: var(--ink); margin-bottom: 18px; }
+.guide-faq details { border-top: 1px solid var(--rule); padding: 14px 0; }
+.guide-faq details:last-child { border-bottom: 1px solid var(--rule); }
+.guide-faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.guide-faq summary::after { content: "+"; font-weight: 800; }
+.guide-faq details[open] summary::after { content: "−"; }
+.guide-faq details p { margin: 10px 0 0; }
+.related-guides { margin-top: 32px; padding-top: 22px; border-top: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; font-weight: 650; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: #eff1f4; padding: 1px 5px; border-radius: 4px; color: var(--ink); }
+@media (max-width: 680px) {
+  .guide-video { grid-template-columns: 1fr; }
+  .guide-video-frame { max-width: 260px; margin: 0 auto; }
+}

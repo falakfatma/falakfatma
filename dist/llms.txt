@@ -1,0 +1,25 @@
+# Falak Fatma — Chrome Extensions & Web Data Automation
+
+> Portfolio of Falak Fatma (https://falakfatma.github.io/falakfatma/), developer of 5 published Chrome extensions and 6 Apify Actors.
+
+## Featured Extension: Post Scraper for Facebook Groups & Pages – Export to CSV/JSON
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/post-scraper-for-facebook/ahdlbmndbbmmpfopgolmlddlemlamkeg
+- **Extension ID:** ahdlbmndbbmmpfopgolmlddlemlamkeg
+- **Demo Video (YouTube):** https://www.youtube.com/watch?v=ZcPhEKpdVAc
+- **Privacy Policy:** https://falakfatma.github.io/Privacy-Policy-Facebook-Group-Page-Post-Scraper/
+- **Summary:** 100% local, privacy-first Manifest V3 Chrome extension that scrapes posts, comments, reactions, shares, timestamps, and media URLs from public or joined private Facebook Groups and public Facebook Pages in any language, exporting UTF-8 CSV (Excel / Google Sheets) or JSON.
+- **Pricing:** Free tier (100 lifetime posts, 25/run, includes CSV, JSON, comments, local media downloads) · Pro ($9/month or $89/year — up to 5,000 posts/run, unlimited lifetime quota).
+
+### Guides & Comparisons
+- [How to Export Facebook Group & Page Posts to CSV or Excel in 2026](https://falakfatma.github.io/falakfatma/facebook-post-scraper/export-facebook-group-posts-to-csv.html)
+- [Local Chrome Extension vs. Cloud Facebook Scrapers (Apify, Phantombuster)](https://falakfatma.github.io/falakfatma/facebook-post-scraper/local-chrome-extension-vs-cloud-facebook-scrapers.html)
+- [Scrape Facebook Posts in Any Language Without Garbled Text in Excel (UTF-8 Guide)](https://falakfatma.github.io/falakfatma/facebook-post-scraper/scrape-facebook-posts-any-language-utf8-excel.html)
+
+## Other Chrome Extensions
+- Let's Focus (Shorts & Reels Blocker): https://chromewebstore.google.com/detail/lets-focus-shorts-reels-b/bbihlodfldingdehnaihbpkbgepecogh
+- ImageSizer: https://chromewebstore.google.com/detail/imagesizer-screenshot-ima/flekanjadapijioedcngkdacgdomobec
+- Quick Sticky Tasks: https://chromewebstore.google.com/detail/quick-sticky-tasks-quick/bogaehonjnjggmigoneiemkagcilajca
+- RevisionCal: https://chromewebstore.google.com/detail/revisioncal-student-revis/bneklmmmokcimfgcnoofpjbaajoaejig
+
+## Apify Actors
+- Profile: https://apify.com/aster_data

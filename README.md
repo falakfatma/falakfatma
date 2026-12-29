@@ -4,13 +4,13 @@
 
 What can a browser do for you, and what can the open web tell you? I build Chrome extensions and Apify Actors to find out, specializing in browser engineering and web data automation. I've published **11 products** to the Chrome Web Store and Apify, including tools that export Facebook group data locally, monitor Threads by keyword and turn URLs into screenshots and device mockups. Each one is live, so pick a problem below and try the tool that solves it.
 
-[LinkedIn](https://www.linkedin.com/in/falak-fatma-22b7972a1/) · [Apify](https://apify.com/aster_data)
+[Portfolio](https://falakfatma.github.io/falakfatma/) · [LinkedIn](https://www.linkedin.com/in/falak-fatma-22b7972a1/) · [Apify](https://apify.com/aster_data)
 
 ### 🧩 Chrome extensions
 
 | Extension | What it does |
 | :-- | :-- |
-| ⭐ [**Facebook Post Scraper**](https://chromewebstore.google.com/detail/facebook-group-page-post/ahdlbmndbbmmpfopgolmlddlemlamkeg) | Turns Facebook groups and Pages into clean CSV or JSON, running locally in your browser |
+| ⭐ [**Facebook Post Scraper**](https://chromewebstore.google.com/detail/post-scraper-for-facebook/ahdlbmndbbmmpfopgolmlddlemlamkeg) | Turns Facebook groups and Pages into clean CSV or JSON, running locally in your browser ([Guides](https://falakfatma.github.io/falakfatma/#facebook-guides)) |
 | [**Let's Focus**](https://chromewebstore.google.com/detail/lets-focus-shorts-reels-b/bbihlodfldingdehnaihbpkbgepecogh) | Blocks YouTube Shorts and Instagram Reels |
 | [**Quick Sticky Tasks**](https://chromewebstore.google.com/detail/quick-sticky-tasks-quick/bogaehonjnjggmigoneiemkagcilajca) | Colorful notes and quick to-dos, right where you're already working |
 | [**ImageSizer**](https://chromewebstore.google.com/detail/imagesizer-screenshot-ima/flekanjadapijioedcngkdacgdomobec) | Resizes, styles, and exports screenshots |
